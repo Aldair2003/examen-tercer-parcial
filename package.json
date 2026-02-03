@@ -1,0 +1,26 @@
+{
+  "name": "sistema-alertas-academicas",
+  "version": "1.0.0",
+  "description": "Sistema de Alertas Académicas - Arquitectura Microfrontend",
+  "private": true,
+  "scripts": {
+    "install:all": "pnpm install",
+    "dev:sender": "pnpm --filter alert-sender start",
+    "dev:dashboard": "pnpm --filter alert-dashboard start",
+    "dev:host": "pnpm --filter host start",
+    "build:all": "pnpm -r build",
+    "clean": "pnpm -r exec rm -rf node_modules && rm -rf node_modules"
+  },
+  "keywords": [
+    "microfrontend",
+    "module-federation",
+    "react",
+    "styled-components"
+  ],
+  "author": "Victor",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
